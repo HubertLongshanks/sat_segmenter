@@ -20,7 +20,7 @@ python -c "from osgeo import gdal; print(gdal.__version__)"
 
 ### Pretrained weights
 
-- **Satlas:** download the SatlasPretrain Swin-B NAIP weights (`satlas_pretrain_swinb_naip.pth`). By default the script looks for this file in the repo root.
+- **Satlas:** download the SatlasPretrain Swin-B NAIP weights (`satlas_pretrain_swinb_naip.pth`). By default the script looks for this file in the repo root. Model weights here: https://huggingface.co/allenai/satlas-pretrain
 - **DINOv3:** the weights download automatically from Hugging Face (`facebook/dinov3-vitl16-pretrain-sat493m`). This model is gated, so request access on its Hugging Face page and log in first:
   ```bash
   hf auth login
